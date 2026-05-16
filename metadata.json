@@ -1,0 +1,5 @@
+{
+  "name": "Raid DRP APV",
+  "description": "Statische React/Vite website voor Diamond Roleplay regels en Discord-links. Geen API of backend nodig.",
+  "requestFramePermissions": []
+}
